@@ -8,7 +8,7 @@ tags:
 !!! overview "On this Page"
     - Where to find the OnDemand portal
     - How to sign in
-    - What to do if you can't get in
+    - Troubleshooting
 
 **Open OnDemand** is the web gateway to the Research Cluster. It lets you launch interactive applications, submit jobs, browse files and open a terminal from your browser, with nothing to install on your own machine. This page covers getting logged in; for what the portal does once you are there, see the [Open OnDemand Overview](../software/OnDemand/ondemand.md).
 
@@ -20,8 +20,8 @@ You need an account on the Research Cluster. If you do not have one, [fill in th
 
 Visit **[https://ondemand.otago.ac.nz](https://ondemand.otago.ac.nz)** in your web browser.
 
-!!! info "Legacy portal"
-    A few applications are still hosted on the legacy instance at [https://ondemand-legacy.otago.ac.nz](https://ondemand-legacy.otago.ac.nz). You log in to it the same way. See [Available Apps](../software/OnDemand/available_apps.md) for which apps are where.
+!!! warning "Legacy portal"
+    The legacy Open OnDemand instance at https://ondemand-legacy.otago.ac.nz has been deprecated and is no longer supported.
 
 ## Sign In
 
@@ -39,7 +39,7 @@ After a successful login, you will be taken to the OnDemand home page:
 ## Troubleshooting
 
 **I can't reach the OnDemand portal.**
-: Check that you are on the University network or connected via the [VPN](https://ask.otago.ac.nz/knowledgebase/article/KA-10002113).
+: Check that you are on the University network or connected via [eduVPN](eduVPN.md).
 
 **I'm getting an authentication error.**
 : Ensure you are using your full university email address. If MFA is enabled on your account, complete the second-factor prompt when asked.
